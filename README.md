@@ -53,3 +53,19 @@ kode-n-vibe-pocket-notes-v1 with broken JSON, then reload. The app should recove
 localStorage belongs to this browser and origin. It is not encrypted, synced, or suitable for secrets.
 
 Retest missing, valid, and malformed stored data before considering the exercise complete.
+
+<!-- mastery-kit:start -->
+## How to know you nailed it
+
+[![Mastery checks](https://github.com/kodenvibekenya/js-pocket-notes/actions/workflows/mastery.yml/badge.svg)](https://github.com/kodenvibekenya/js-pocket-notes/actions/workflows/mastery.yml)
+
+Open [MASTERY.md](MASTERY.md), then run:
+
+```sh
+node --test test/mastery.test.mjs
+```
+
+The untouched challenge is expected to start red. Keep the failures visible while you work; make the implementation satisfy the checks instead of deleting, skipping, or weakening them.
+
+A project is complete only when the automated checks, real-use/manual checks, and all three explain-back prompts pass. The [free KODE Ń VIBE mastery guide](https://kodenvibe.tech/notes/mastery/) explains why a green check alone is not enough.
+<!-- mastery-kit:end -->
