@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Practice JavaScript modules and localStorage with pocket notes.">
+  <title>Pocket Notes — JavaScript Practice</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <p class="eyebrow">JavaScript milestone 4</p>
+    <h1>Pocket notes</h1>
+    <p>Save short learning reminders on this device. Do not enter secrets.</p>
+
+    <form id="note-form" class="panel">
+      <label for="title">Title</label>
+      <input id="title" name="title" required maxlength="60">
+      <label for="body">Note</label>
+      <textarea id="body" name="body" required maxlength="500" rows="4"></textarea>
+      <button type="submit">Save note</button>
+    </form>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <section class="panel" aria-labelledby="saved-heading">
+      <h2 id="saved-heading">Saved notes</h2>
+      <div id="notes" class="notes"></div>
+    </section>
+  </main>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
